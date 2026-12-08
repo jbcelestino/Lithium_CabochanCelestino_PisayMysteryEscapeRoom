@@ -43,10 +43,10 @@ Each puzzle allows up to **three incorrect attempts** before triggering a perman
   * Created and configured the shared GitHub repository.
   * Implemented the `EscapePuzzle` abstract parent class (`escape_puzzle.py`).
   * Developed the `CipherPuzzle` (`cipher_puzzle.py`) and `LogicPuzzle` (`logic_puzzle.py`) subclasses on the `feature-puzzle-classes` branch.
-  * Conducted peer code review, merge conflict resolution, file recovery/rollback demonstrations, and program testing.
+  * Conducted peer code review, file recovery/rollback demonstrations, and program testing.
 
 * **Developer B (Vincent Miguel V. Cabochan):**
   * Developed the `CodeVault` (`code_vault.py`) subclass on the `feature-escape-system` branch.
   * Implemented the polymorphic `run_puzzle(puzzle)` function, progress/attempt tracking, and sequential unlocking logic (`game_system.py`).
   * Built the interactive main menu loop (`main.py`).
-  * Conducted peer code review and program testing.
+  * Conducted peer code review, merge conflict resolution, and program testing.
